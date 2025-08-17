@@ -1,0 +1,14 @@
+blinker==1.9.0
+cbor2==5.7.0
+click==8.2.1
+Flask==3.1.1
+itsdangerous==2.2.0
+Jinja2==3.1.6
+luma.core==2.5.1
+luma.lcd==2.11.0
+MarkupSafe==3.0.2
+pillow==10.3.0
+RPi.GPIO==0.7.1
+smbus2==0.5.0
+spidev==3.7
+Werkzeug==3.1.3
